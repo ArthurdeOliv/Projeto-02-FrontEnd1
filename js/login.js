@@ -12,10 +12,10 @@ const validations = {
 
 // Mapear placeholders aos tipos de validação
 const placeholderMap = {
-  'Nome': 'nome',
-  'Email': 'email',
-  'Senha': 'senha',
-  'Cpf': 'cpf'
+  'Nome*': 'nome',
+  'Email*': 'email',
+  'Senha*': 'senha',
+  'Cpf*': 'cpf'
 };
 
 const validateAllInputs = () => {
@@ -45,16 +45,16 @@ const handleSubmit = (event) => {
   event.preventDefault();
 
   const nomeInput = Array.from(inputs).find(
-    input => input.getAttribute('placeholder') === 'Nome'
+    input => input.getAttribute('placeholder') === 'Nome*'
   );
   const emailInput = Array.from(inputs).find(
-    input => input.getAttribute('placeholder') === 'Email'
+    input => input.getAttribute('placeholder') === 'Email*'
   );
   const senhaInput = Array.from(inputs).find(
-    input => input.getAttribute('placeholder') === 'Senha'
+    input => input.getAttribute('placeholder') === 'Senha*'
   );
   const cpfInput = Array.from(inputs).find(
-    input => input.getAttribute('placeholder') === 'Cpf'
+    input => input.getAttribute('placeholder') === 'Cpf*'
   );
 
   localStorage.setItem('Conta', nomeInput.value); 

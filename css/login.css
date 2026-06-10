@@ -1,14 +1,74 @@
-*{
-        background-color: rgb(45, 43, 43);
 
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
 }
 
+body {
+    font-family: Arial, sans-serif;
+    background: #f4f4f9;
+    color: #333;
+    line-height: 1.6;
+}
+
+header {
+    background: #111;
+    color: #fff;
+    padding: 1rem 2rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+header .logo h1 {
+    color: #e63946;
+    font-size: 2rem;
+    margin-bottom: 0.2rem;
+}
+
+header .logo p {
+    font-size: 0.9rem;
+    color: #ccc;
+}
+
+header nav ul {
+    list-style: none;
+    display: flex;
+    gap: 1rem;
+}
+
+header nav a {
+    color: #fff;
+    text-decoration: none;
+    font-weight: bold;
+    transition: color 0.2s;
+}
+
+header nav a:hover {
+    color: #e63946;
+}
+
+.banner {
+    background-size: cover;
+    color: #1c1b1b;
+    text-align:left;
+    padding: 2rem 2rem;
+}
+
+.banner h2 {
+    font-size: 2.5rem;
+}
+
+.banner p {
+    font-size: 1.2rem;
+}
 
 .login-form{
     align-items: center;
     display: flex;
     flex-direction: column;
-    height: 100vh;
     justify-content: center;    
 }
 
@@ -20,19 +80,17 @@
     margin-bottom: 50px;
 }
 
-.login_header img{
-    width: 100px;
-}
+
 
 .login_header h1{
-    color: #ffffff;
+    color: #e63946;
     font-size: 1.8em;
 }
 
 .login_input{
     border: 2px solid #4f4c4c;
     border-radius: 8px;
-    color: #ffffff;
+    color: #352e2e;
     font-size: 1.2em;
     margin-bottom: 15px;
     max-width: 300px;
@@ -55,7 +113,7 @@
 .login_button{
     background-color: #28a745;
     border-radius: 8px;
-    color: aliceblue;
+    color: #484141;
     cursor: pointer; /*muda o tipo do cursor*/
     font-size: 1.2em;
     max-width: 300px;
@@ -66,7 +124,7 @@
 
 .login_button:disabled{
     background-color: #a3a3a3;
-    color: #fdfdfd;
+    color: #484141;
     cursor: auto;
 }
 

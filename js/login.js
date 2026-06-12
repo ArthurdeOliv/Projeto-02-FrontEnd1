@@ -14,8 +14,8 @@ const validations = {
 const placeholderMap = {
   'Nome*': 'nome',
   'Email*': 'email',
-  'Senha*': 'senha',
-  'Cpf*': 'cpf'
+  'Senha(min. 6 caracteres)*': 'senha',
+  'Cpf*(XXX.XXX.XXX-XX)': 'cpf'
 };
 
 const validateAllInputs = () => {
@@ -51,17 +51,17 @@ const handleSubmit = (event) => {
     input => input.getAttribute('placeholder') === 'Email*'
   );
   const senhaInput = Array.from(inputs).find(
-    input => input.getAttribute('placeholder') === 'Senha*'
+    input => input.getAttribute('placeholder') === 'Senha(min. 6 caracteres)*'
   );
   const cpfInput = Array.from(inputs).find(
-    input => input.getAttribute('placeholder') === 'Cpf*'
+    input => input.getAttribute('placeholder') === 'Cpf*(XXX.XXX.XXX-XX)'
   );
 
-  localStorage.setItem('Conta', nomeInput.value); 
-  localStorage.setItem('Conta', emailInput.value); 
-  localStorage.setItem('Conta', senhaInput.value); 
-  localStorage.setItem('Conta', cpfInput.value); 
-  window.location = 'pages/game.html';
+  localStorage.setItem('Conta nome', nomeInput.value); 
+  localStorage.setItem('Conta email', emailInput.value); 
+  localStorage.setItem('Conta senha', senhaInput.value); 
+  localStorage.setItem('Conta cpf', cpfInput.value); 
+  window.location = '../index.html';
 };
 
 inputs.forEach((input) => {

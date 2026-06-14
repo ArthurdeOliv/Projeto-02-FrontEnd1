@@ -1,0 +1,131 @@
+.produtos {
+    margin-bottom: 2rem;
+}
+
+.produtos h2 {
+    color: var(--cor-principal);
+    margin-bottom: 1.5rem;
+}
+
+.produtos .item button {
+    background: var(--cor-principal);
+    color: var(--cor-texto-claro);
+    border: none;
+    padding: .5rem 1rem;
+    border-radius: 4px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: background .2s;
+    margin-top: .5rem;
+}
+
+.produtos .item button:hover {
+    background: var(--cor-fundo-escuro);
+}
+
+.carrinho {
+    background: #eee;
+    padding: 2rem;
+    border-radius: 8px;
+    max-width: 600px;
+    margin: 2rem auto;
+    text-align: center;
+}
+
+.carrinho h2 {
+    color: var(--cor-principal);
+    margin-bottom: 1rem;
+}
+
+#itensCarrinho p {
+    margin: .5rem 0;
+    font-size: .95rem;
+    color: var(--cor-texto);
+}
+
+#itensCarrinho button {
+    background: var(--cor-principal);
+    color: var(--cor-texto-claro);
+    border: none;
+    padding: .3rem .6rem;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: .8rem;
+    margin-left: .5rem;
+    transition: background .2s;
+}
+
+#itensCarrinho button:hover {
+    background: var(--cor-fundo-escuro);
+}
+
+.total {
+    font-weight: bold;
+    margin-top: 1rem;
+    font-size: 1.1rem;
+}
+
+#btnFinalizar {
+    background: var(--cor-principal);
+    color: var(--cor-texto-claro);
+    border: none;
+    padding: .8rem 1.2rem;
+    border-radius: 4px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: background .2s;
+    margin-top: 1rem;
+}
+
+#btnFinalizar:hover {
+    background: var(--cor-fundo-escuro);
+}
+
+#mensagemCompra {
+    margin-top: 1rem;
+    font-size: .95rem;
+    color: var(--cor-principal);
+}
+
+@media (max-width: 1024px) and (min-width: 769px) {
+    .grid {
+        justify-content: space-around;
+    }
+    .item {
+        width: 45%;
+    }
+    .carrinho {
+        max-width: 90%;
+    }
+}
+
+@media (max-width: 768px) {
+    .grid {
+        flex-direction: column;
+        align-items: center;
+    }
+    .item {
+        width: 80%;
+    }
+    .carrinho {
+        width: 90%;
+        padding: 1.5rem;
+    }
+    #btnFinalizar {
+        width: 100%;
+    }
+}
+
+@media (max-width: 320px) {
+    .item {
+        width: 100%;
+    }
+    .carrinho {
+        width: 100%;
+        padding: 1rem;
+    }
+    #btnFinalizar {
+        font-size: .9rem;
+        padding: .6rem;
+    }
+}

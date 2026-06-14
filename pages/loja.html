@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>UltraBrutal Cards - Loja</title>
+    <link rel="stylesheet" href="../css/styles.css">
+    <link rel="stylesheet" href="../css/loja.css">
+</head>
+<body>
+
+    <header>
+        <div class="logo">
+            <h1>UltraBrutal</h1>
+            <p>Figurinhas e Cartas Colecionáveis</p>
+        </div>
+        <nav>
+            <ul>
+                <li><a href="../index.html">Início</a></li>
+                <li><a href="loja.html">Loja</a></li>
+                <li id="navConta"><a href="login.html">Login</a></li>
+                <li id="navAdmin" style="display:none;"><a href="relatorios.html">Relatórios</a></li>
+                <li id="navLogout" style="display:none;"><a href="#" id="btnLogout">Sair</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section class="produtos">
+            <h2>Nossos Produtos</h2>
+            <div class="grid" id="gridProdutos"></div>
+        </section>
+
+        <section class="carrinho">
+            <h2>Carrinho</h2>
+            <div id="itensCarrinho"></div>
+            <p class="total">Total: R$ <span id="totalCarrinho">0,00</span></p>
+            <button id="btnFinalizar">Finalizar Compra</button>
+            <p id="mensagemCompra"></p>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 UltraBrutal - Todos os direitos reservados</p>
+    </footer>
+
+    <script src="../js/loja.js"></script>
+</body>
+</html>

@@ -14,10 +14,17 @@
 }
 
 body {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
     font-family: Arial, sans-serif;
     background: var(--cor-fundo-claro);
     color: var(--cor-texto);
     line-height: 1.6;
+}
+
+main {
+    flex: 1;
 }
 
 header {

@@ -25,9 +25,13 @@ formCadastro.addEventListener('submit', (event) => {
   const cpf = document.getElementById('cpf').value.trim();
 
   let clientes = JSON.parse(localStorage.getItem('clientes')) || [];
-  clientes.push({ nome, email, senha, cpf });
+
+  const numero = clientes.length + 1;
+  const id = 'C' + String(numero).padStart(3, '0');
+
+  clientes.push({ id, nome, email, senha, cpf });
   localStorage.setItem('clientes', JSON.stringify(clientes));
 
-  alert("Cadastro realizado com sucesso!");
+  alert("Cadastro realizado com sucesso! Seu ID: " + id);
   window.location.href = 'login.html';
 });

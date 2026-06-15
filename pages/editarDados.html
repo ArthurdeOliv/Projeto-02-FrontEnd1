@@ -1,47 +1,42 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>UltraBrutal - Editar Dados</title>
-  <link rel="stylesheet" href="../css/styles.css">
-  <link rel="stylesheet" href="../css/cadastro.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>UltraBrutal - Editar Dados</title>
+    <link rel="stylesheet" href="../css/styles.css">
+    <link rel="stylesheet" href="../css/cadastro.css">
 </head>
 <body>
-  <header>
-    <div class="logo">
-      <h1>UltraBrutal</h1>
-      <p>Figurinhas e Cartas Colecionáveis</p>
-    </div>
-    <nav>
-      <ul>
-        <li><a href="../index.html">Início</a></li>
-        <li><a href="loja.html">Loja</a></li>
-        <li id="nav-login"><a href="login.html">Login</a></li>
-        <li><a href="cadastro.html">Cadastro</a></li>        
-        <li id="nav-editar"><a href="editarDados.html">Editar dados</a></li>
-      </ul>
-    </nav>
-  </header>
 
-  <main class="cadastro-container">
-    <h2 class="cadastro-title">Editar meus dados</h2>
-    <p class="cadastro-subtitle">O ID não pode ser alterado</p>
+    <header>
+        <div class="logo">
+            <h1>UltraBrutal</h1>
+            <p>Figurinhas e Cartas Colecionáveis</p>
+        </div>
+        <nav><ul></ul></nav>
+    </header>
 
-    <form class="cadastro-form" id="formEditar">
-      <input id="id" class="cadastro_input" type="text" placeholder="ID" disabled>
-      <input id="nome" class="cadastro_input" type="text" placeholder="Nome*" required>
-      <input id="email" class="cadastro_input" type="email" placeholder="Email*" required>
-      <input id="senha" class="cadastro_input" type="password" placeholder="Senha (min. 6 caracteres)*" required>
-      <input id="cpf" class="cadastro_input" type="text" placeholder="CPF* (apenas números)" required>
-      <button class="cadastro_button" type="submit">Salvar alterações</button>
-    </form>
-  </main>
+    <main class="cadastro-container">
+        <h2 class="cadastro-title">Editar meus dados</h2>
+        <p class="cadastro-subtitle">O ID não pode ser alterado</p>
+        <form class="cadastro-form" id="formEditar">
 
-  <footer>
-    <p>&copy; 2026 UltraBrutal</p>
-  </footer>
+            <input id="id"    class="cadastro_input" type="text"     placeholder="ID"    disabled>
+            <input id="nome"  class="cadastro_input" type="text"     placeholder="Nome*" required>
+            <input id="email" class="cadastro_input" type="email"    placeholder="E-mail*" required>
+            <input id="senha" class="cadastro_input" type="password" placeholder="Senha*" required>
+            <input id="cpf"   class="cadastro_input" type="text"     placeholder="CPF* (apenas números)" required>
+            <button class="cadastro_button" type="submit">Salvar alterações</button>
+        </form>
+        <a href="conta.html" class="btn-voltar-conta">← Voltar à conta</a>
+    </main>
 
-  <script src="../js/editarDados.js"></script>
+    <footer>
+        <p>&copy; 2026 UltraBrutal - Minha Conta</p>
+    </footer>
+
+    <script src="../js/nav.js"></script>
+    <script src="../js/editarDados.js"></script>
 </body>
 </html>

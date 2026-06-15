@@ -52,3 +52,13 @@
 .cadastro_button:hover:enabled {
     background: var(--cor-fundo-escuro);
 }
+
+.cadastro-login a {
+    color: var(--cor-principal);
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.cadastro-login a:hover {
+    text-decoration: underline;
+}

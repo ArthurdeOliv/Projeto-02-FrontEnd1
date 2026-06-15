@@ -7,9 +7,6 @@ const validateLogin = () => {
   inputsLogin.forEach((input) => {
     if (input.value.trim() === "") {
       allFilled = false;
-      input.style.borderColor = '#ff6b6b';
-    } else {
-      input.style.borderColor = '#28a745';
     }
   });
   buttonLogin.disabled = !allFilled;

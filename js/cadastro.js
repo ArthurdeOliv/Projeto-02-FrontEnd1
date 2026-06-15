@@ -30,3 +30,4 @@ formCadastro.addEventListener('submit', (event) => {
 
   alert("Cadastro realizado com sucesso!");
   window.location.href = 'login.html';
+});

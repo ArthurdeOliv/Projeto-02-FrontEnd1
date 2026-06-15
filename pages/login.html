@@ -1,52 +1,44 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="pt-BR">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="stylesheet" href="../css/login.css">
-    <script src="../js/login.js" defer></script>
-    <title>Login</title>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>UltraBrutal - Login</title>
+  <link rel="stylesheet" href="../css/styles.css">
+  <link rel="stylesheet" href="../css/login.css">
 </head>
 <body>
-    <header>
-        <div class="logo">
-            <h1>UltraBrutal</h1>
-            <p>Figurinhas e Cartas Colecionáveis</p>
-        </div>
-        <nav>
-            <ul>
-                <li><a href="../index.html">Início</a></li>
-                <li><a href="loja.html">Loja</a></li>
-                <li><a href="cadastro.html">Cadastro</a></li>
-            </ul>
-        </nav>
-    </header>
+  <header>
+    <div class="logo">
+      <h1>UltraBrutal</h1>
+      <p>Figurinhas e Cartas Colecionáveis</p>
+    </div>
+    <nav>
+      <ul>
+        <li><a href="../index.html">Início</a></li>
+        <li><a href="loja.html">Loja</a></li>
+        <li><a href="cadastro.html">Cadastro</a></li>
+      </ul>
+    </nav>
+  </header>
 
-    <section class="banner">
-        <h2>Acesso a conta</h2>
-        <p>Faça login para acessar sua conta</p>
-    </section>
-
-    <form class= "login-form">
-        <div class="login_header">
-            <h1>Login</h1>
-        </div>
-
-        <input type = "text" placeholder="Nome*" class="login_input">
-        <input type = "text" placeholder="Email*" class="login_input">
-        <input type = "text" placeholder="Senha(min. 6 caracteres)*" class="login_input">
-        <input type = "text" placeholder="Cpf*(XXX.XXX.XXX-XX)" class="login_input">
-        
-        <button type="submit" class="login_button" disabled>Continuar</button>
+  <main class="login-container">
+    <h2 class="login-title">Acesso à conta</h2>
+    <p class="login-subtitle">Faça login para acessar sua conta</p>
+    <form class="login-form">
+      <input id="email" class="login_input" type="email" placeholder="Email*" required>
+      <input id="senha" class="login_input" type="password" placeholder="Senha (min. 6 caracteres)*" required>
+      <button class="login_button" type="submit" disabled>Continuar</button>
     </form>
+    <p class="login-register">
+      Não tem uma conta? <a href="cadastro.html">Cadastre-se agora!</a>
+    </p>
+  </main>
 
-    <section class = "cadastro">
-        <p>Não tem uma conta? <a href="./cadastro.html">Cadastre-se agora!</a></p>
-    </section>
+  <footer>
+    <p>&copy; 2026 UltraBrutal - Login</p>
+  </footer>
 
-    <footer>
-        <p>&copy; 2026 UltraBrutal - Todos os direitos reservados</p>
-    </footer>
-
+  <script src="../js/login.js"></script>
 </body>
 </html>

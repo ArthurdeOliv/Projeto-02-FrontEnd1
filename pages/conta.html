@@ -1,31 +1,55 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>UltraBrutal Cards</title>
-    <link rel="stylesheet" href="login.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>UltraBrutal - Minha Conta</title>
+  <link rel="stylesheet" href="../css/styles.css">
+  <link rel="stylesheet" href="../css/conta.css">
 </head>
 <body>
+  <header>
+    <div class="logo">
+      <h1>UltraBrutal</h1>
+      <p>Minha Conta</p>
+    </div>
+    <nav>
+      <ul>
+        <li><a href="../index.html">Início</a></li>
+        <li><a href="loja.html">Loja</a></li>
+        <li><a href="login.html">Login</a></li>
+      </ul>
+    </nav>
+  </header>
 
-    <header>
-        <div class="logo">
-            <h1>UltraBrutal</h1>
-            <p>Gerenciamento de conta</p>
-        </div>
-        <nav>
-            <ul>
-                <li><a href="#">Início</a></li>
-                <li><a href="#">Figurinhas</a></li>
-                <li><a href="#">Cartas</a></li>
-                <li><a href="#">Contato</a></li>
-                <li><a href="#">Login</a></li>
-            </ul>
-        </nav>
-    </header>
+  <main>
+    <section class="dados-cliente">
+      <h2>Meus Dados</h2>
+      <p><strong>Nome:</strong> <span id="nomeCliente"></span></p>
+      <p><strong>Email:</strong> <span id="emailCliente"></span></p>
+      <p><strong>CPF:</strong> <span id="cpfCliente"></span></p>
+      <button id="btnEditar">Editar Dados</button>
+    </section>
 
-    <footer>
-        <p>&copy; 2026 UltraBrutal - Todos os direitos reservados</p>
-    </footer>
+    <section class="historico-compras">
+      <h2>Histórico de Compras</h2>
+      <table id="tabelaCompras">
+        <thead>
+          <tr><th>ID</th><th>Itens</th><th>Total</th><th>Data</th></tr>
+        </thead>
+        <tbody></tbody>
+      </table>
+    </section>
+
+    <section class="acoes-conta">
+      <button id="btnLogout">Sair da Conta</button>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 UltraBrutal - Minha Conta</p>
+  </footer>
+
+  <script src="../js/conta.js"></script>
 </body>
 </html>

@@ -1,71 +1,37 @@
-const inputs = document.querySelectorAll('.login_input');
-const button = document.querySelector('.login_button');
-const form = document.querySelector('.login-form');
+const formLogin = document.querySelector('.login-form');
+const inputsLogin = document.querySelectorAll('.login_input');
+const buttonLogin = document.querySelector('.login_button');
 
-// Validações específicas para cada tipo de input
-const validations = {
-  nome: (value) => value.length >= 3,
-  email: (value) => /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(value),
-  senha: (value) => value.length >= 6,
-  cpf: (value) => /^\d{3}\.\d{3}\.\d{3}-\d{2}$/.test(value)
-};
-
-// Mapear placeholders aos tipos de validação
-const placeholderMap = {
-  'Nome*': 'nome',
-  'Email*': 'email',
-  'Senha(min. 6 caracteres)*': 'senha',
-  'Cpf*(XXX.XXX.XXX-XX)': 'cpf'
-};
-
-const validateAllInputs = () => {
-  let allValid = true;
-
-  inputs.forEach((input) => {
-    const placeholder = input.getAttribute('placeholder');
-    const validationType = placeholderMap[placeholder];
-    const isValid = validations[validationType](input.value);
-
-    if (!isValid) {
-      allValid = false;
+const validateLogin = () => {
+  let allFilled = true;
+  inputsLogin.forEach((input) => {
+    if (input.value.trim() === "") {
+      allFilled = false;
       input.style.borderColor = '#ff6b6b';
     } else {
       input.style.borderColor = '#28a745';
     }
   });
+  buttonLogin.disabled = !allFilled;
+};
 
-  if (allValid) {
-    button.removeAttribute('disabled');
+const handleLogin = (event) => {
+  event.preventDefault();
+
+  const email = document.getElementById('email').value.trim();
+  const senha = document.getElementById('senha').value.trim();
+
+  const clientes = JSON.parse(localStorage.getItem('clientes')) || [];
+  const usuario = clientes.find(c => c.email === email && c.senha === senha);
+
+  if (usuario) {
+    localStorage.setItem('usuarioLogado', usuario.email);
+    alert("Login realizado com sucesso!");
+    window.location = '../index.html';
   } else {
-    button.setAttribute('disabled', '');
+    alert("Email ou senha inválidos! Se não tem conta, cadastre-se.");
   }
 };
 
-const handleSubmit = (event) => {
-  event.preventDefault();
-
-  const nomeInput = Array.from(inputs).find(
-    input => input.getAttribute('placeholder') === 'Nome*'
-  );
-  const emailInput = Array.from(inputs).find(
-    input => input.getAttribute('placeholder') === 'Email*'
-  );
-  const senhaInput = Array.from(inputs).find(
-    input => input.getAttribute('placeholder') === 'Senha(min. 6 caracteres)*'
-  );
-  const cpfInput = Array.from(inputs).find(
-    input => input.getAttribute('placeholder') === 'Cpf*(XXX.XXX.XXX-XX)'
-  );
-
-  localStorage.setItem('Conta nome', nomeInput.value); 
-  localStorage.setItem('Conta email', emailInput.value); 
-  localStorage.setItem('Conta senha', senhaInput.value); 
-  localStorage.setItem('Conta cpf', cpfInput.value); 
-  window.location = '../index.html';
-};
-
-inputs.forEach((input) => {
-  input.addEventListener('input', validateAllInputs);
-});
-
-form.addEventListener('submit', handleSubmit);
+inputsLogin.forEach((input) => input.addEventListener('input', validateLogin));
+formLogin.addEventListener('submit', handleLogin);

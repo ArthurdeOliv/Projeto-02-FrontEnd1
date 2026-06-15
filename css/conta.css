@@ -1,0 +1,78 @@
+.dados-cliente, .historico-compras, .acoes-conta {
+    background: #f5f5f5;
+    padding: 2rem;
+    border-radius: 8px;
+    margin: 2rem auto;
+    max-width: 800px;
+}
+
+.dados-cliente h2, .historico-compras h2 {
+    color: var(--cor-principal);
+    margin-bottom: 1rem;
+}
+
+.dados-cliente p {
+    font-size: 1rem;
+    margin: .5rem 0;
+    color: var(--cor-texto);
+}
+
+#btnEditar, #btnLogout {
+    background: var(--cor-principal);
+    color: var(--cor-texto-claro);
+    border: none;
+    padding: .7rem 1.2rem;
+    border-radius: 4px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: background .2s;
+    margin-top: 1rem;
+}
+
+#btnEditar:hover, #btnLogout:hover {
+    background: var(--cor-fundo-escuro);
+}
+
+.historico-compras table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 1rem;
+}
+
+.historico-compras th, .historico-compras td {
+    border: 1px solid #ccc;
+    padding: .8rem;
+    text-align: center;
+    font-size: .95rem;
+}
+
+.historico-compras th {
+    background: var(--cor-principal);
+    color: var(--cor-texto-claro);
+}
+
+.historico-compras tr:nth-child(even) {
+    background: #eee;
+}
+
+@media (max-width: 768px) {
+    .dados-cliente, .historico-compras, .acoes-conta {
+        width: 90%;
+        padding: 1.5rem;
+    }
+    .historico-compras table {
+        font-size: .85rem;
+    }
+}
+
+@media (max-width: 320px) {
+    .dados-cliente, .historico-compras, .acoes-conta {
+        width: 100%;
+        padding: 1rem;
+    }
+    #btnEditar, #btnLogout {
+        width: 100%;
+        font-size: .9rem;
+        padding: .6rem;
+    }
+}

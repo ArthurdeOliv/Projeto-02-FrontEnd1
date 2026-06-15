@@ -1,48 +1,42 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>UltraBrutal - Cadastro</title>
-  <link rel="stylesheet" href="../css/styles.css">
-  <link rel="stylesheet" href="../css/cadastro.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>UltraBrutal - Cadastro</title>
+    <link rel="stylesheet" href="../css/styles.css">
+    <link rel="stylesheet" href="../css/cadastro.css">
 </head>
 <body>
-  <header>
-    <div class="logo">
-      <h1>UltraBrutal</h1>
-      <p>Figurinhas e Cartas Colecionáveis</p>
-    </div>
-    <nav>
-      <ul>
-        <li><a href="../index.html">Início</a></li>
-        <li><a href="loja.html">Loja</a></li>
-        <li><a href="login.html">Login</a></li>
-        <li><a href="cadastro.html">Cadastro</a></li>
-        <li id="nav-editar"><a href="editarDados.html">Editar dados</a></li>
-      </ul>
-    </nav>
-  </header>
 
-  <main class="cadastro-container">
-    <h2 class="cadastro-title">Crie sua conta</h2>
-    <p class="cadastro-subtitle">Preencha os dados para se cadastrar</p>
-    <form class="cadastro-form">
-        <input id="nome" class="cadastro_input" type="text" placeholder="Nome*" required>
-        <input id="email" class="cadastro_input" type="email" placeholder="Email*" required>
-        <input id="senha" class="cadastro_input" type="password" placeholder="Senha (min. 6 caracteres)*" required>
-        <input id="cpf" class="cadastro_input" type="text" placeholder="Cpf* (apenas números)" required>
-        <button class="cadastro_button" type="submit" disabled>Continuar</button>
-    </form>
-    <p class="cadastro-login">
-      Já tem uma conta? <a href="login.html">Faça login</a>
-    </p>
-  </main>
+    <header>
+        <div class="logo">
+            <h1>UltraBrutal</h1>
+            <p>Figurinhas e Cartas Colecionáveis</p>
+        </div>
+        <nav><ul></ul></nav>
+    </header>
 
-  <footer>
-    <p>&copy; 2026 UltraBrutal - Cadastro</p>
-  </footer>
+    <main class="cadastro-container">
+        <h2 class="cadastro-title">Crie sua conta</h2>
+        <p class="cadastro-subtitle">Preencha os dados para se cadastrar</p>
+        <form class="cadastro-form">
+            <input id="nome" class="cadastro_input" type="text" placeholder="Nome*" required>
+            <input id="email" class="cadastro_input" type="email" placeholder="E-mail*" required>
+            <input id="senha" class="cadastro_input" type="password" placeholder="Senha*" required>
+            <input id="cpf" class="cadastro_input" type="text" placeholder="CPF* (apenas números)" required>
+            <button class="cadastro_button" type="submit" disabled>Criar conta</button>
+        </form>
+        <p class="cadastro-login">
+            Já tem uma conta? <a href="login.html">Faça login</a>
+        </p>
+    </main>
 
-  <script src="../js/cadastro.js"></script>
+    <footer>
+        <p>&copy; 2026 UltraBrutal - Cadastro</p>
+    </footer>
+
+    <script src="../js/nav.js"></script>
+    <script src="../js/cadastro.js"></script>
 </body>
 </html>

@@ -1,24 +1,14 @@
 const produtos = [
-    { id: "P001", nome: "Figurinha1", descricao: "Descrição da Figurinha1", preco: 5.00, imagem: "../assets/figurinha.jpg" },
-    { id: "P002", nome: "Carta1", descricao: "Descrição da Carta1", preco: 10.00, imagem: "../assets/carta.jpg" },
-    { id: "P003", nome: "Figurinha2", descricao: "Descrição da Figurinha2", preco: 6.00, imagem: "../assets/figurinha.jpg" },
-    { id: "P004", nome: "Carta2", descricao: "Descrição da Carta2", preco: 12.00, imagem: "../assets/carta.jpg" },
-    { id: "P005", nome: "Figurinha3", descricao: "Descrição da Figurinha3", preco: 7.00, imagem: "../assets/figurinha.jpg" },
-    { id: "P006", nome: "Carta3", descricao: "Descrição da Carta3", preco: 14.00, imagem: "../assets/carta.jpg" },
-    { id: "P007", nome: "Figurinha4", descricao: "Descrição da Figurinha4", preco: 8.00, imagem: "../assets/figurinha.jpg" },
-    { id: "P008", nome: "Carta4", descricao: "Descrição da Carta4", preco: 16.00, imagem: "../assets/carta.jpg" },
-    { id: "P009", nome: "Figurinha5", descricao: "Descrição da Figurinha5", preco: 9.00, imagem: "../assets/figurinha.jpg" },
-    { id: "P010", nome: "Carta5", descricao: "Descrição da Carta5", preco: 18.00, imagem: "../assets/carta.jpg" },
-    { id: "P011", nome: "Figurinha6", descricao: "Descrição da Figurinha6", preco: 5.50, imagem: "../assets/figurinha.jpg" },
-    { id: "P012", nome: "Carta6", descricao: "Descrição da Carta6", preco: 11.00, imagem: "../assets/carta.jpg" },
-    { id: "P013", nome: "Figurinha7", descricao: "Descrição da Figurinha7", preco: 6.50, imagem: "../assets/figurinha.jpg" },
-    { id: "P014", nome: "Carta7", descricao: "Descrição da Carta7", preco: 13.00, imagem: "../assets/carta.jpg" },
-    { id: "P015", nome: "Figurinha8", descricao: "Descrição da Figurinha8", preco: 7.50, imagem: "../assets/figurinha.jpg" },
-    { id: "P016", nome: "Carta8", descricao: "Descrição da Carta8", preco: 15.00, imagem: "../assets/carta.jpg" },
-    { id: "P017", nome: "Figurinha9", descricao: "Descrição da Figurinha9", preco: 8.50, imagem: "../assets/figurinha.jpg" },
-    { id: "P018", nome: "Carta9", descricao: "Descrição da Carta9", preco: 17.00, imagem: "../assets/carta.jpg" },
-    { id: "P019", nome: "Figurinha10", descricao: "Descrição da Figurinha10", preco: 9.50, imagem: "../assets/figurinha.jpg" },
-    { id: "P020", nome: "Carta10", descricao: "Descrição da Carta10", preco: 19.00, imagem: "../assets/carta.jpg" }
+    { id: "P001", nome: "Figurinha Neymar", descricao: "Figurinha rara do Neymar.", preco: 5.00, imagem: "../assets/figurinha.jpg" },
+    { id: "P002", nome: "Carta O Grande Hacker", descricao: "Carta colecionável O Grande Hacker.", preco: 10.00, imagem: "../assets/carta.jpg" },
+    { id: "P003", nome: "Figurinha Bill", descricao: "Figurinha do Bill.", preco: 6.00, imagem: "../assets/bill.jpg" },
+    { id: "P004", nome: "Carta Abner", descricao: "Carta colecionável Abner.", preco: 12.00, imagem: "../assets/abner.jpg" },
+    { id: "P005", nome: "Figurinha Paquetá", descricao: "Figurinha do Paquetá.", preco: 7.00, imagem: "../assets/paqueta.jpg" },
+    { id: "P006", nome: "Carta Rainha", descricao: "Carta brilhante Rainha Elizabeth.", preco: 14.00, imagem: "../assets/rainha.jpg" },
+    { id: "P007", nome: "Figurinha Messi", descricao: "Figurinha lendária do Messi Careca.", preco: 8.00, imagem: "../assets/messi.jpg" },
+    { id: "P008", nome: "Brutal ", descricao: "Pacote especial UltraBrutal.", preco: 18.00, imagem: "../assets/brutal.jpg" },
+    { id: "P009", nome: "Carta Pode Não", descricao: "Carta prateada Pode Não.", preco: 16.00, imagem: "../assets/podenao.webp" },
+    { id: "P010", nome: "Figurinha Gato", descricao: "Figurinha edição limitada Gato lambusado", preco: 9.00, imagem: "../assets/gato.jpg" }
 ]
 
 let carrinho = []

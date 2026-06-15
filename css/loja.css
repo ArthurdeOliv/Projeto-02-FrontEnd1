@@ -7,6 +7,12 @@
     margin-bottom: 1.5rem;
 }
 
+.produtos .item {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
 .produtos .item button {
     background: var(--cor-principal);
     color: var(--cor-texto-claro);
@@ -16,7 +22,7 @@
     cursor: pointer;
     font-weight: bold;
     transition: background .2s;
-    margin-top: .5rem;
+    margin-top: auto;
 }
 
 .produtos .item button:hover {
